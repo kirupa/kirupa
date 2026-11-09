@@ -28,7 +28,7 @@ I also keep [MCP server](https://github.com/kirupa/awesome-mcp-servers) and [rem
 
 ## Where kirupa.com lives
 
-The entirety of [kirupa.com](https://www.kirupa.com) is stored and managed in **kirupaWWW**, my private repository. It is the home for the full website; this public repository contains tutorial examples and supporting code.
+The entirety of [kirupa.com](https://www.kirupa.com) is stored and managed in **kirupaWWW**, my private repository. It is the home for the full website; this public repository contains tutorial examples and supporting code. This repo is also where the most action happens, both in terms of commit activity as well as harebrained experiments.
 
 Because kirupaWWW is private, its contents aren't publicly accessible. The published tutorials and examples are available on kirupa.com.
 
