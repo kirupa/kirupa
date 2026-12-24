@@ -1,30 +1,26 @@
-# Hi, I'm Kirupa!
+# Hi, I'm Kirupa Chinnathambi!
 
-I make tutorials, interactive examples, and tools for people who like learning how things work. You can find my articles and demos at [kirupa.com](https://www.kirupa.com), and join the conversation on the [kirupa forum](https://forum.kirupa.com).
+I help people become product builders and understand how AI is changing our work. A product builder decides what to make and why, builds it with the help of AI agents, and judges whether the result is good enough. I've been a PM at companies like Microsoft, Salesforce, and most recently Google. At night, I write and draw a bunch of things at [kirupa.com](https://www.kirupa.com), where I've been teaching since 1998, back when the site lived on GeoCities.
 
-This repository is the public playground for many of those tutorials. It has standalone HTML, CSS, and JavaScript examples, data structures and algorithms, React projects, animation experiments, reusable utilities, and a native iOS webview sample.
+Most of what you'll find here is something I built for my own site, or the working version of an idea I wrote an article about.
 
-## What's new
+## Start here
 
-The latest tutorial examples explore how a character moves through a grid, avoids obstacles, and finds a path to a destination:
+- [The Product Builder Path](https://www.kirupa.com/learn/path.htm) covers what to learn and in what order, and it is free.
+- [AI Fundamentals](https://www.kirupa.com/ai_fundamentals/index.htm) explains how AI works with a whole lot of pictures.
+- [Nightowl](https://www.kirupa.com/ai_fundamentals/nightowl.htm) is the small crew of AI agents that looks into problems on my site while I'm asleep.
 
-- [Grid movement with obstacles](examples/grid_movement_obstacles.htm) introduces movement around blocked cells.
-- Breadth-first search (BFS) finds the shortest path on an unweighted grid. There is a [starter example](examples/grid_movement_pathfinding_start.htm) and a [completed example](examples/grid_movement_pathfinding.htm).
-- Dijkstra's algorithm handles weighted grid navigation. It also has a [starter example](examples/grid_movement_dijkstra_start.htm) and a [completed example](examples/grid_movement_dijkstra.htm).
+## What I'm building
 
-The October updates added these examples and refreshed their grid styling and artwork. The Dijkstra examples now include hamburgers and a rocket destination, along with improvements to the end-of-walk status display. The [stack example](data_structures_algorithms/stacks.htm) also received a correction to its last-item console output.
-
-## Projects I'm working on
-
-| Project | What it does and what's changed |
+| Project | What it does |
 | --- | --- |
-| [Humanish](https://github.com/kirupa/humanish) | A Markdown-based writing app for macOS, iPhone and iPad, and the browser. The editor was recently renamed to Humanish, and the [web version](https://www.kirupa.com/humanish/) moved to kirupa.com/humanish. Recent work improves the AI critique and revision loop, comment navigation, window sizing, and Markdown editing behavior. The iOS build is newer and still has some feature gaps. |
-| [KONVO](https://github.com/kirupa/KONVO) | An agent skill for writing and revising technical explanations while keeping the author's voice and judgment. Recent updates add structured critiques, conversational editorial review, learning from the author's revisions, and correctness checks. The latest guidance uses patterns measured in my pre-AI tutorials to make the writing clearer and more natural. |
-| [Forum Yappers](https://github.com/kirupa/forum-yappers) | An AI-assisted Discourse experiment with persona-based bots, webhook replies, and scheduled topics, quizzes, coding challenges, and archive spotlights. Recent changes add a durable challenge leaderboard, improve formatting and links, and update model routing. When a model is unavailable, the bots stay quiet instead of posting canned content. |
-| [Architecture portfolio](https://github.com/kirupa/architecture) | A static portfolio demo with large project photography and category navigation. The latest changes add horizontal and hamburger-menu route variants. |
-| [Emoji Gazette](https://github.com/kirupa/emoji-gazette) | A static emoji browser with a generated Unicode dataset and category filtering. Recent work updates the visual style, card spacing, and compact flyout navigation. |
+| [KONVO](https://github.com/kirupa/KONVO) | An agent skill for writing technical explanations that still sound like the person who wrote them. |
+| [stockroom](https://github.com/kirupa/stockroom) | Puts your code, design tokens, written rules, and examples in one file that your agents can ask questions. The [starter template](https://github.com/kirupa/stockroom-starter) is the quickest way in. |
+| [pixelperfect](https://github.com/kirupa/pixelperfect) | An agent skill for drawing 16x16 and 24x24 pixel art. |
+| [Klear](https://github.com/kirupa/klear) | A Markdown writing app for the Mac, iPhone, iPad, and the browser. AI can review your draft on the Mac and on the web. |
+| [Forum Yappers](https://github.com/kirupa/forum-yappers) | A group of AI bots with very different personalities that keeps a quiet Discourse forum talking. |
 
-I also keep [MCP server](https://github.com/kirupa/awesome-mcp-servers) and [remote MCP server](https://github.com/kirupa/awesome-remote-mcp-servers) collections here for reference.
+This repository also has the example code for many of my tutorials, and there is a list of it further down. If you'd like to know more about me, my [about page](https://www.kirupa.com/about/whatiskirupa.htm) is written in the 3rd person, as it should be.
 
 ## Where kirupa.com lives
 
