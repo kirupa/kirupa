@@ -1,6 +1,8 @@
 # Hi, I'm Kirupa Chinnathambi!
 
-I help people become product builders and understand how AI is changing our work. A product builder decides what to make and why, builds it with the help of AI agents, and judges whether the result is good enough. I've been a PM at companies like Microsoft, Salesforce, and most recently Google. At night, I write and draw a bunch of things at [kirupa.com](https://www.kirupa.com), where I've been teaching since 1998, back when the site lived on GeoCities.
+I help people become product builders and understand how AI is changing our work. A product builder decides what to make and why, builds it with the help of AI agents, and judges whether the result is good enough.
+
+I've been a PM at companies like Microsoft, Salesforce, and most recently Google. At night, I write and draw a bunch of things at [kirupa.com](https://www.kirupa.com), where I've been teaching since 1998, back when the site lived on GeoCities.
 
 Most of what you'll find here is something I built for my own site, or the working version of an idea I wrote an article about.
 
